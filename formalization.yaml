@@ -1,0 +1,198 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Square-Lattice SAW Connective Constant Renewal Core (μ_{Z^2} > 2.63332443, Constant 38a)"
+  description: >-
+    Zero-Mathlib Lean 4.37.1 pure-kernel formalization (decide +kernel, zero
+    native_decide) of the algebraic renewal, two-point convexity, and
+    constructive zero-K_hi finite-stage resolvent reduction core for
+    teorth/optimizationproblems Constant 38a certifying stage-500
+    renewal surplus > 1 at q_new = 7005116370000000000 (2^64 / q_new = 2.633324430227... >
+    263332443 / 100000000 = 2.63332443, beating [Tir2026-38a-v2]). Proves in
+    Solution.lean and its C38aSAW.* import closure (zero sorry, zero
+    native_decide): (1) two-point power-series convexity and rational-denominator
+    floor soundness, (2) decoupled-width and non-seam disjointness, (3) all
+    4,097/4,097 analytic w=1 checks at q1=7005132500000000000 and Sec 4.1(a)/(c) non-seam
+    lambda checks, and (4) an end-to-end compositional stage-500 renewal
+    surplus theorem instantiating our rational-scaled zero-K_hi finite-stage
+    resolvent correction with slack lift (L=250 >= 2) across all 4,096 states.
+    The combinatorial SAW/bridge bridge to mu_{Z^2} and generation of the
+    outward-rounded strip/kernel tables at q0 and q1 are external to Lean; the
+    tables and complete zero-float verifier certificate/verify_38a.py
+    (SHA-256 3dd7adf75bb94c1788df73067cede6446e11454dc6f3728cb8840297fa8e0b00, 12/12 tamper controls) are bundled in certificate/.
+  authors:
+    - "Felix Kamieth"
+  license: "MIT"
+  responsible_maintainers:
+    - "Felix Kamieth"
+
+repository:
+  role: "substantive-development"
+
+classification:
+  arxiv:
+    - "math.PR"
+    - "math.CO"
+  msc2020:
+    - "82B41"
+
+sources:
+  - title: "A self-contained lower bound mu_{Z^2} > 26333/10000 for the square-lattice connective constant via streamed three-crossing seam renewal"
+    authors:
+      - "Sonny"
+    id: "https://github.com/SonnyChecksIn/saw-connective-constant-38a/tree/01008c85d3fe75f63eca72ca86253ef37ff8cfd8"
+    type: "other"
+    location: "https://github.com/SonnyChecksIn/saw-connective-constant-38a/tree/01008c85d3fe75f63eca72ca86253ef37ff8cfd8"
+    relationship: "adapts"
+    author_endorsement: "not-contacted"
+    note: >-
+      Provides the (M_B=19, M_C=18, s=4, D=14, G=64) three-crossing seam renewal
+      engines (strip_bc_exact.cpp, kernel_a_stream.cpp) and pinned q0 lower and
+      upper strip/kernel enclosures used here.
+  - title: "Exact rational/integer certificate for C_38a (v2)"
+    authors:
+      - "Nakul Tiruviluamala"
+    id: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_38a_v2"
+    type: "other"
+    location: "https://github.com/theslyprofessor/opt-certs-2026-12/tree/059163751e408b5b9ebebb0ce750ddda023480d0/C_38a_v2"
+    relationship: "adapts"
+    author_endorsement: "not-contacted"
+    note: >-
+      Provides the pinned fresh_v2 q1=7005132500000000000 strip/kernel enclosures
+      (W=17, E=12, WV=16) combined here with two-point convexity, exact bc_18_hi,
+      and constructive zero-K_hi finite-stage resolvent correction with slack lift.
+  - title: "Decoupled-Width Three-Crossing Seam Renewal and Factored Vertex-by-Vertex Transfer Certification for the Square-Lattice SAW Connective Constant"
+    authors:
+      - "Reid Ryo Kawane"
+    id: "doi:10.5281/zenodo.25250729"
+    type: "other"
+    location: "https://doi.org/10.5281/zenodo.25250729"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: >-
+      Introduced decoupled-width horizons (M_C <= M_B <= M_C + s) and constructive
+      finite-stage rational contraction (1 - r^k) w <= b_k without spectral assumptions.
+  - title: "A lower bound for the square-lattice connective constant (non-seam refilling & resolvent correction)"
+    authors:
+      - "Alex Gu"
+    id: "https://github.com/FireflySentinel/optimization-constants-llm-experiment/tree/9f15ec1978cc1089a41b3307a9f68991ff7f0133/saw-connective-constant"
+    type: "other"
+    location: "https://github.com/FireflySentinel/optimization-constants-llm-experiment/tree/9f15ec1978cc1089a41b3307a9f68991ff7f0133/saw-connective-constant"
+    relationship: "adapts"
+    author_endorsement: "not-contacted"
+    note: >-
+      Introduced the h=1 non-seam refilling extension and resolvent correction idea,
+      upgraded here to a constructive finite-stage zero-K_hi theorem with slack lift.
+  - title: "A lower bound for the square-lattice connective constant from three-crossing seams"
+    authors:
+      - "V. Jandhyala"
+    id: "doi:10.5281/zenodo.25169303"
+    type: "other"
+    location: "https://doi.org/10.5281/zenodo.25169303"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Introduced three-crossing seam renewal on the square lattice."
+  - title: "Optimization Problems: Constant 38a (Square-lattice SAW connective constant)"
+    contributors:
+      - name: "Damek Davis"
+        role: "maintainer"
+      - name: "Paata Ivanisvili"
+        role: "maintainer"
+      - name: "Terence Tao"
+        role: "maintainer"
+    id: "https://teorth.github.io/optimizationproblems/constants/38a.html"
+    type: "other"
+    location: "https://github.com/teorth/optimizationproblems/blob/main/constants/38a.md"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Public problem tracker defining C_38 = mu_{Z^2} and recording bounds."
+
+status:
+  scope: >-
+    Proves C38aSAW.c38a_saw_lower_bound (the algebraic renewal, two-point convexity,
+    disjointness, analytic w=1, non-seam lambda, and compositional stage-500
+    renewal surplus reduction core across all 4,096 states) in Solution.lean and
+    its C38aSAW.* import closure using pure kernel reduction (decide +kernel, zero
+    native_decide). sorry_count excludes the single deliberate placeholder sorry in
+    Challenge.lean for Comparator checking. Combinatorial SAW/bridge definitions and
+    precomputed strip/kernel interval tables are external to Lean (bundled and
+    checked by zero-float certificate/verify_38a.py with 12/12 tamper controls).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "C38aSAW.c38a_saw_lower_bound"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Gemini (Google Antigravity)"
+      framework: "Google Antigravity"
+      tool_setup: "AI-assisted proof design, strip transfer execution, zero-float verifier authoring, and Lean 4.37.1 formalization under human direction"
+      prompting_notes: >-
+        AI assisted with deriving the rational-scaled constructive zero-K_hi
+        finite-stage resolvent correction theorem with slack lift, running Sonny's
+        unmodified strip_bc_exact engine for bc_18_hi at q1, authoring verify_38a.py
+        (zero floats, 12/12 tamper controls), and building the zero-Mathlib Lean 4.37.1
+        Palomar formalization.
+  notes: >-
+    All mathematical proofs, verification gates, Lean statement audits, and
+    repository releases were directed, reviewed, and approved by Felix Kamieth.
+
+fidelity:
+  divergences: >-
+    Challenge.lean formalizes the algebraic renewal, two-point convexity,
+    disjointness, analytic w=1, non-seam lambda, and compositional stage-500
+    renewal surplus reduction core over rational-scaled operators K/D, NOT a
+    combinatorial definition of Z^2 self-avoiding walks or mu_{Z^2}. Two bridges
+    remain external to Lean: (1) combinatorial SAW/bridge definitions and Kesten
+    concatenation lifting finite-stage irreducible-bridge mass > 1 at q_new / 2^64
+    to mu_{Z^2} > 2^64 / q_new; and (2) soundness of the precomputed strip/kernel
+    interval tables at q0 and q1 (base_q0.json, fresh_q1.json, sonny_q0_hi.json,
+    and bc18_hi_q1.json from Sonny's unmodified strip_bc_exact.cpp), which are
+    bundled in certificate/ and checked by standalone zero-float verify_38a.py.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Felix Kamieth"
+  notes: >-
+    Author-side statement audit, independent adversarial red-team review, Lean
+    4.37.1 pure-kernel build, #guard_msgs axiom check (AxiomAudit.lean), and
+    12/12 adversarial tamper gate on certificate/verify_38a.py performed prior
+    to submission.
+
+alignment:
+  namespace: "C38aSAW"
+  statements:
+    - source: "Algebraic renewal, two-point convexity, and stage-500 constructive zero-K_hi resolvent surplus core for Constant 38a (q_new = 7005116370000000000, 2^64/q_new > 263332443/100000000)"
+      lean: "C38aSAW.c38a_saw_lower_bound"
+      module: "Challenge"
+      status: "proved"
+      note: >-
+        Instantiates the rational-scaled constructive zero-K_hi finite-stage
+        resolvent correction with slack lift across all 4,096 states to deduce
+        strict stage-500 combined renewal mass > 1 from external rational-table
+        enclosures, alongside two-point convexity, disjointness, 4,097/4,097
+        analytic w=1 checks, and Sec 4.1(a)/(c) lambda checks. Combinatorial SAW
+        definitions and strip/kernel table generation remain external.
+
+acknowledgements: >-
+  Sonny ([Son2026-38a]) for the (19,18,4,14,64) engines and q0 tables; Nakul
+  Tiruviluamala ([Tir2026-38a-v2]) for the fresh_v2 q1 tables; Reid Ryo Kawane
+  ([Kaw2026-38a]) for decoupled-width horizons and finite-stage contraction;
+  Alex Gu ([Gu2026]) for non-seam refilling and the resolvent correction idea;
+  V. Jandhyala ([Jan2026-38a]); Terence Tao, Damek Davis, and Paata Ivanisvili
+  for maintaining optimizationproblems.

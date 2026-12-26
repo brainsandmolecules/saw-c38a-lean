@@ -1,0 +1,26 @@
+{
+  "problem": "38a",
+  "method": "two_point_convexity_plus_constructive_finite_stage_resolvent_with_slack_lift_and_h1_refilling",
+  "base_file": "base_q0.json",
+  "base_sha256": "4e3762b5204a8d2f83805c69f70f869df6ea802b506182af479eebefb1f256ef",
+  "fresh_file": "fresh_q1.json",
+  "fresh_sha256": "8f1f9bb6174b399eba1874d6d694187a5ec5b09388e77f31ad1c8f422b4c723c",
+  "sonny_hi_file": "sonny_q0_hi.json",
+  "sonny_hi_sha256": "1f68c805e61c2a812374abad8d1260c3589e8e0b05670110796929c9cd91c53d",
+  "bc18_hi_file": "bc18_hi_q1.json",
+  "bc18_hi_sha256": "c24f5cb3e174f51de50a0228b6d87d3099921cda089726ef3a5569cdcb8885f5",
+  "q_new": 7005116370000000000,
+  "claimed_lb": [
+    263332443,
+    100000000
+  ],
+  "f": 65602298971385613,
+  "r_num": 944292,
+  "r_den": 1000000,
+  "k_stage": 500,
+  "L_res": 250,
+  "non_seam_lambda": [
+    16313,
+    100000
+  ]
+}

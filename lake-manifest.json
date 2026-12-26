@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "c38a_saw_connective_lb",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
